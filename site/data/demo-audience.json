@@ -1,0 +1,405 @@
+{
+ "about": "Clearly labelled DEMO audience ratings, so the audience score is not empty on first visit. They are not real users or real opinions; the number of Sahi demo ratings per title (out of 3) simply follows the critic score. Users can switch them off on any title page.",
+ "ratings": {
+  "12th-fail": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "sahi",
+    "text": "Demo sample text: a third Sahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "laapataa-ladies": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "sahi",
+    "text": "Demo sample text: a third Sahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "stree-2": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "jawan": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "animal": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "adipurush": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "nahi",
+    "text": "Demo sample text: a Nahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "nahi",
+    "text": "Demo sample text: another Nahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "jailer": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "maharaja": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "amaran": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "rrr": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "kalki-2898-ad": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "manjummel-boys": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "sahi",
+    "text": "Demo sample text: a third Sahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "aavesham": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "sahi",
+    "text": "Demo sample text: a third Sahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "bramayugam": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "sahi",
+    "text": "Demo sample text: a third Sahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "kantara": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "aparajito-2022": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "sairat-2016": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "sahi",
+    "text": "Demo sample text: a third Sahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "panchayat-season-3": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "scam-1992-the-harshad-mehta-story": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "sahi",
+    "text": "Demo sample text: another Sahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ],
+  "heeramandi-the-diamond-bazaar": [
+   {
+    "user": "demo_viewer_1",
+    "verdict": "sahi",
+    "text": "Demo sample text: a Sahi rating, to show how the audience score works.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_2",
+    "verdict": "nahi",
+    "text": "Demo sample text: another Nahi rating, not from a real viewer.",
+    "date": "2026-12-08"
+   },
+   {
+    "user": "demo_viewer_3",
+    "verdict": "nahi",
+    "text": "Demo sample text: a third Nahi rating, for layout only.",
+    "date": "2026-12-08"
+   }
+  ]
+ }
+}

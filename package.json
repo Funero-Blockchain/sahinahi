@@ -1,0 +1,12 @@
+{
+  "name": "sahinahi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SahiNahi: an Indian review aggregator for films and OTT shows. Every review is Sahi or Nahi.",
+  "type": "module",
+  "scripts": {
+    "test": "node tools/validate-data.mjs && node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 8080 --directory site"
+  },
+  "license": "MIT"
+}

@@ -100,7 +100,7 @@ button:hover, .btn:hover { background: #2c3770; color: #fff; }
 .f-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 .filters .f-actions { grid-column: 3 / -1; justify-content: flex-end; }
 .result-count { font-weight: 600; color: var(--muted); }
-.empty { color: var(--muted); padding: 20px 0; }
+.empty, .loading { color: var(--muted); padding: 20px 0; }
 
 /* title page */
 .title-page { padding: 26px 0; }

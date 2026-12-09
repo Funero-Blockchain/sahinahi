@@ -33,6 +33,13 @@ export function validate({ titles, demo }) {
     if (!Array.isArray(t.cast) || t.cast.length < 2) bad(t, 'cast needs at least 2 names');
     if (!Array.isArray(t.genres) || !t.genres.length || t.genres.some((g) => !GENRES.includes(g))) bad(t, `genres ${t.genres} not in the list`);
     if (!/^https:\/\//.test(t.source_url || '')) bad(t, 'source_url must be https');
+    // Optional festival world premiere before the Indian release: festival reviews may date from it.
+    let earliest = t.release_date;
+    if (t.premiere != null) {
+      if (!/^\d{4}-\d{2}(-\d{2})?$/.test(t.premiere.date || '') || !t.premiere.event) bad(t, 'premiere needs date (YYYY-MM[-DD]) and event');
+      else if (t.premiere.date > t.release_date) bad(t, 'premiere must not be after release_date');
+      else earliest = t.premiere.date.length === 7 ? t.premiere.date + '-01' : t.premiere.date;
+    }
     const reviews = t.critic_reviews || [];
     if (reviews.length < 3) bad(t, 'needs at least 3 verified critic reviews');
     const urls = new Set();
@@ -42,7 +49,7 @@ export function validate({ titles, demo }) {
       if (urls.has(r.url)) bad(t, `duplicate review url ${r.url}`);
       urls.add(r.url);
       if (!ISO.test(r.date || '')) bad(t, `review date must be YYYY-MM-DD: ${r.url}`);
-      if (r.date < shiftDays(t.release_date, -45)) bad(t, `review dated well before release: ${r.url}`);
+      if (r.date < shiftDays(earliest, -45)) bad(t, `review dated well before release: ${r.url}`);
       if (!['sahi', 'nahi'].includes(r.verdict)) bad(t, `bad verdict ${r.verdict}`);
       if (r.rating != null) {
         if (ratingFraction(r.rating) == null) bad(t, `unreadable rating ${r.rating}`);

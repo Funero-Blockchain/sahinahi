@@ -40,6 +40,12 @@ for (const width of [390, 1280]) {
   await go('#/');
   check(await page.locator('.row').count() >= 3, `${tag} home shows trending / new releases / certified rows`);
   check((await page.locator('.row h2').allTextContents()).join('|').includes('New releases'), `${tag} home has New releases`);
+  const newest = titles.map((t) => t.release_date).sort().at(-1);
+  const firstNew = await page.locator('.row', { hasText: 'New releases' }).locator('.card h3').first().innerText();
+  check(titles.some((t) => t.title === firstNew && t.release_date === newest), `${tag} New releases starts with the newest title (${firstNew}, ${newest})`);
+  const stats = await page.locator('[data-testid=stats]').innerText();
+  const reviewTotal = titles.reduce((n, t) => n + t.critic_reviews.length, 0);
+  check(stats.includes(`${titles.length} titles`) && stats.includes(`${reviewTotal} real critic reviews`), `${tag} home stats line: ${stats}`);
   await noOverflow('home');
   await shot('home');
   await go('#/browse');
@@ -100,11 +106,20 @@ for (const width of [390, 1280]) {
   check(true, `${tag} sign in again works`);
   const stored = await page.evaluate(() => localStorage.getItem('sahinahi.users.v1'));
   check(!stored.includes('correct horse'), `${tag} password is not stored in plain text`);
+  // one-click guest account (for reviewers): signs up the first time, signs in after that
+  await go('#/account');
+  await page.click('[data-action=logout]');
+  await go(`#/title/${sample.id}`);
+  await page.click('[data-testid=guest-login]');
+  await page.waitForSelector('form.rate-box');
+  check((await page.locator('[data-testid=nav-account]').innerText()) === 'guest', `${tag} guest button signs in as guest and opens the rating form`);
 
   // 4. Search and filters
   await go('#/browse?q=prabhas');
   const found = await page.locator('.grid .card h3').allTextContents();
-  check(found.includes('Kalki 2898 AD') && found.includes('Adipurush') && found.length === 2, `${tag} search "prabhas" finds Kalki 2898 AD and Adipurush (${found.join(', ')})`);
+  const expectedPrabhas = titles.filter((t) => t.cast.some((c) => /prabhas/i.test(c))).map((t) => t.title);
+  check(found.includes('Kalki 2898 AD') && found.includes('Adipurush') && JSON.stringify(found.sort()) === JSON.stringify(expectedPrabhas.sort()),
+    `${tag} search "prabhas" finds exactly the titles he stars in (${found.join(', ')})`);
   await go('#/browse');
   await page.selectOption('#f-lang', 'Malayalam');
   await page.waitForFunction(() => location.hash.includes('lang=Malayalam'));

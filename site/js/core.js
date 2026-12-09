@@ -164,7 +164,7 @@ export function validateReview(verdict, text) {
 export function formatDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
   const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  return `${d} ${months[m - 1]} ${y}`;
+  return d ? `${d} ${months[m - 1]} ${y}` : `${months[m - 1]} ${y}`; // "YYYY-MM" when only the month is known
 }
 
 /** Small deterministic hash (FNV-1a) used for poster colours and demo data. */

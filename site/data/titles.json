@@ -1,6 +1,6 @@
 {
- "about": "SahiNahi seed data. Facts (language, release date, director, cast, genres) checked against each title's source_url. Every critic review is a real published review that was opened on 2026-12-08: outlet, critic byline, rating as shown on the page (null if none), date shown on the page (some outlets show only an 'updated' date), and URL. Verdict: 'sahi' when the review's own rating is at least 3/5 (basis 'rating'); unrated reviews are 'sahi' only when clearly positive (basis 'tone'). Summaries are SahiNahi's own paraphrase.",
- "verified_on": "2026-12-08",
+ "about": "SahiNahi seed data. Facts (language, release date, director, cast, genres) checked against each title's source_url. Every critic review is a real published review that was opened on 2026-12-08 (titles added in v2: 2026-12-09) (titles added in v2: 2026-12-09): outlet, critic byline, rating as shown on the page (null if none), date shown on the page (some outlets show only an 'updated' date), and URL. Verdict: 'sahi' when the review's own rating is at least 3/5 (basis 'rating'); unrated reviews are 'sahi' only when clearly positive (basis 'tone'). Summaries are SahiNahi's own paraphrase.",
+ "verified_on": "2026-12-09",
  "titles": [
   {
    "id": "12th-fail",
@@ -28,7 +28,7 @@
    "source_url": "https://en.wikipedia.org/wiki/12th_Fail",
    "critic_reviews": [
     {
-     "outlet": "Rediff.com",
+     "outlet": "Rediff",
      "critic": "Deepa Gahlot",
      "rating": "4/5",
      "verdict": "sahi",
@@ -38,7 +38,7 @@
      "summary": "An enthusiastic review that hails Vikrant Massey's lead performance as outstanding and credits the writing and direction for a moving underdog story."
     },
     {
-     "outlet": "Scroll.in",
+     "outlet": "Scroll",
      "critic": "Nandini Ramnath",
      "rating": null,
      "verdict": "sahi",
@@ -115,7 +115,7 @@
    "source_url": "https://en.wikipedia.org/wiki/Laapataa_Ladies",
    "critic_reviews": [
     {
-     "outlet": "Scroll.in",
+     "outlet": "Scroll",
      "critic": "Nandini Ramnath",
      "rating": null,
      "verdict": "sahi",
@@ -212,7 +212,7 @@
      "summary": "Credits the scale, effects and a few funny scenes, but finds the gags hit-or-miss, the second half draggy and the universe-building forced."
     },
     {
-     "outlet": "Rediff.com",
+     "outlet": "Rediff",
      "critic": "Sukanya Verma",
      "rating": "3/5",
      "verdict": "sahi",
@@ -281,7 +281,7 @@
    "source_url": "https://en.wikipedia.org/wiki/Jawan_(film)",
    "critic_reviews": [
     {
-     "outlet": "Scroll.in",
+     "outlet": "Scroll",
      "critic": "Nandini Ramnath",
      "rating": null,
      "verdict": "sahi",
@@ -362,7 +362,7 @@
    "source_url": "https://en.wikipedia.org/wiki/Animal_(2023_Indian_film)",
    "critic_reviews": [
     {
-     "outlet": "Scroll.in",
+     "outlet": "Scroll",
      "critic": "Nandini Ramnath",
      "rating": null,
      "verdict": "nahi",
@@ -450,7 +450,7 @@
    "source_url": "https://en.wikipedia.org/wiki/Adipurush",
    "critic_reviews": [
     {
-     "outlet": "Scroll.in",
+     "outlet": "Scroll",
      "critic": "Nandini Ramnath",
      "rating": null,
      "verdict": "nahi",
@@ -477,7 +477,7 @@
      "basis": "tone",
      "date": "2023-06-16",
      "url": "https://www.thequint.com/entertainment/movie-reviews/adipurush-saif-ali-khan-prabhas-ram-raghav-kriti-sanon-sita",
-     "summary": "Likes the art direction and music, but feels poor VFX, uneven dialogue and a shallow treatment leave the epic emotionally flat."
+     "summary": "Likes the art direction, but feels poor VFX, uneven dialogue and a shallow treatment leave the epic emotionally flat."
     },
     {
      "outlet": "Khaleej Times",
@@ -527,7 +527,7 @@
    "source_url": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
    "critic_reviews": [
     {
-     "outlet": "Scroll.in",
+     "outlet": "Scroll",
      "critic": "Nandini Ramnath",
      "rating": null,
      "verdict": "nahi",
@@ -1045,7 +1045,7 @@
      "basis": "tone",
      "date": "2024-04-11",
      "url": "https://www.filmcompanion.in/reviews/malayalam-review/aavesham-review-a-kickass-fafa-kidnaps-this-wobbly-gangster-comedy-fahadh-faasil-jithu-madhavan",
-     "summary": "An enjoyable ride thanks to a lovable gangster, a fresh young cast and Sushin Shyam's music, despite a wobbly second half that needs time to recover."
+     "summary": "An enjoyable ride thanks to a lovable gangster and a fresh young cast, despite a wobbly second half that needs time to recover."
     },
     {
      "outlet": "The South First",
@@ -1055,7 +1055,7 @@
      "basis": "rating",
      "date": "2024-04-11",
      "url": "https://thesouthfirst.com/entertainment/aavesham-malayalam-movie-review",
-     "summary": "A full-on mass entertainer that is essentially Fahadh's one-man show, carried by comedy, music and visuals rather than any fresh story."
+     "summary": "A full-on mass entertainer that is essentially Fahadh's one-man show, carried by comedy and visuals rather than any fresh story."
     }
    ]
   },
@@ -1176,7 +1176,7 @@
      "basis": "tone",
      "date": "2022-09-30",
      "url": "https://www.filmcompanion.in/reviews/kannada-review/kantara-rishab-shetty-movie-rishab-shetty-leaves-you-with-an-experience-to-cherish",
-     "summary": "A heartfelt, immersive big-screen experience with superb camerawork and music, though it juggles too many themes for its own good."
+     "summary": "A heartfelt, immersive big-screen experience with superb camerawork, though it juggles too many themes for its own good."
     },
     {
      "outlet": "The News Minute",
@@ -1355,7 +1355,7 @@
      "summary": "Sees a powerful, emotional romance that tackles caste and class well and boasts fine lead performances, despite excess length, heavy slow motion and convenient time jumps."
     },
     {
-     "outlet": "DNA",
+     "outlet": "DNA India",
      "critic": "Pratik Ghosh",
      "rating": null,
      "verdict": "sahi",
@@ -1613,7 +1613,7 @@
      "basis": "tone",
      "date": "2024-05-01",
      "url": "https://scroll.in/reel/1067158/heeramandi-review-lahore-luxe-tawaif-saga-runs-on-empty",
-     "summary": "Finds it gorgeous to look at but hollow, with a weak screenplay, thin backstories, simplified history, mannered acting and forgettable music."
+     "summary": "Finds it gorgeous to look at but hollow, with a weak screenplay, thin backstories, simplified history and mannered acting."
     },
     {
      "outlet": "Film Companion",
@@ -1624,6 +1624,1044 @@
      "date": "2024-05-01",
      "url": "https://www.filmcompanion.in/reviews/streaming-reviews/heeramandi-the-diamond-bazaar-review-sanjay-leela-bhansali-netflix-manisha-koirala-sonakshi-sinha",
      "summary": "Admires the sets and camerawork yet calls the storytelling mediocre and incoherent, and objects to how the show reduces its courtesans to victims."
+    }
+   ]
+  },
+  {
+   "id": "chhaava",
+   "title": "Chhaava",
+   "type": "movie",
+   "language": "Hindi",
+   "languages": [
+    "Hindi"
+   ],
+   "release_date": "2025-02-14",
+   "platform": null,
+   "director": "Laxman Utekar",
+   "cast": [
+    "Vicky Kaushal",
+    "Akshaye Khanna",
+    "Rashmika Mandanna",
+    "Ashutosh Rana",
+    "Divya Dutta"
+   ],
+   "genres": [
+    "Action",
+    "Period",
+    "Biography"
+   ],
+   "synopsis": "After the death of Chhatrapati Shivaji Maharaj, his son Sambhaji takes charge of the Maratha kingdom. Adapted from Shivaji Sawant's Marathi novel, the film follows his campaigns against the Mughal emperor Aurangzeb, who sets out to crush the Marathas in the Deccan.",
+   "source_url": "https://en.wikipedia.org/wiki/Chhaava",
+   "critic_reviews": [
+    {
+     "outlet": "Rediff",
+     "critic": "Prasanna D Zore",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-02-14",
+     "url": "https://m.rediff.com/movies/review/chhaava-review/20250214.htm",
+     "summary": "Calls it a crowd-pleasing action entertainer that sidesteps historical facts, but credits the attempt to bring Sambhaji's story to the screen and praises the two lead performances."
+    },
+    {
+     "outlet": "The Times of India",
+     "critic": "Renuka Vyavahare",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-02-14",
+     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/chhaava/movie-review/118225189.cms",
+     "summary": "Finds Vicky Kaushal ferocious in the title role and the climax terrific, while wishing the film had trusted its story more than its spectacle."
+    },
+    {
+     "outlet": "India Today",
+     "critic": "Tushar Joshi",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-02-14",
+     "url": "https://www.indiatoday.in/movies/reviews/story/chhaava-movie-review-vicky-kaushal-rashmika-mandanna-laxman-utekar-2679812-2025-02-14",
+     "summary": "Says the film growls more than it roars: its heart is in the right place and it handles mainstream conventions well, but the trappings around the hero distract from his struggle."
+    },
+    {
+     "outlet": "The Indian Express",
+     "critic": "Shubhra Gupta",
+     "rating": "2.5/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2025-02-14",
+     "url": "https://indianexpress.com/article/entertainment/movie-review/chhaava-movie-review-vicky-kaushal-is-fully-committed-in-laxman-utekars-ultra-loud-ultra-violent-and-exhausting-film-9835599/",
+     "summary": "Finds the film ultra-loud, ultra-violent and exhausting, with a punishing torture climax; Vicky Kaushal's total commitment to the role is the main reason to sit through it."
+    },
+    {
+     "outlet": "The Quint",
+     "critic": "Pratikshya Mishra",
+     "rating": "2.5/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2025-02-14",
+     "url": "https://www.thequint.com/entertainment/movie-reviews/chhaava-film-full-movie-review-vicky-kaushal-rashmika-mandanna-sambhaji-maharaj-story-chhatrapati-shivaji",
+     "summary": "Praises Vicky Kaushal's lead performance but argues the film itself is far less brave than the historical figure it portrays."
+    },
+    {
+     "outlet": "The Hollywood Reporter India",
+     "critic": "Rahul Desai",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2025-02-14",
+     "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/chhaava-movie-review-a-roaring-tribute-to-bad-film-making",
+     "summary": "A strongly negative review that calls the film a roaring showcase of bad filmmaking, so fearful that it reduces history to a clash of gods and demons."
+    }
+   ]
+  },
+  {
+   "id": "homebound",
+   "title": "Homebound",
+   "type": "movie",
+   "language": "Hindi",
+   "languages": [
+    "Hindi"
+   ],
+   "release_date": "2025-09-26",
+   "premiere": {
+    "date": "2025-05-21",
+    "event": "Cannes Film Festival"
+   },
+   "platform": null,
+   "director": "Neeraj Ghaywan",
+   "cast": [
+    "Ishaan Khatter",
+    "Vishal Jethwa",
+    "Janhvi Kapoor",
+    "Harshika Parmar",
+    "Shalini Vatsa"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "synopsis": "Two childhood friends from a village in north India, one Muslim and one Dalit, chase jobs in the police force in the hope of earning respect. Their friendship is tested by prejudice, rivalry and, later, the hardship of the COVID-19 lockdown.",
+   "source_url": "https://en.wikipedia.org/wiki/Homebound_(2025_film)",
+   "critic_reviews": [
+    {
+     "outlet": "The Times of India",
+     "critic": "Renuka Vyavahare",
+     "rating": "5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-09-23",
+     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/homebound/movie-review/124069000.cms",
+     "summary": "Calls it a haunting reflection on public apathy and the struggle for dignity, and rates it as filmmaking at its finest."
+    },
+    {
+     "outlet": "The Indian Express",
+     "critic": "Shubhra Gupta",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-09-26",
+     "url": "https://indianexpress.com/article/entertainment/movie-review/homebound-movie-review-ishaan-khatter-vishal-jethwa-janhvi-kapoor-film-unflinchingly-brings-up-troubling-home-truths-10272276/",
+     "summary": "Says the film unflinchingly raises troubling truths about the country, yet leaves the viewer with compassion and a cautious sense of hope."
+    },
+    {
+     "outlet": "Rediff",
+     "critic": "Deepa Gahlot",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-09-26",
+     "url": "https://www.rediff.com/movies/review/homebound-review/20250926.htm",
+     "summary": "Highly recommends the film and values that the director's independent voice gets heard amid big-budget Bollywood releases."
+    },
+    {
+     "outlet": "Cinema Express",
+     "critic": "Namrata Joshi",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-05-23",
+     "url": "https://www.cinemaexpress.com/hindi/review/2025/May/23/homebound-movie-review-solidarity-in-suppression",
+     "summary": "Praises an authenticity that goes beyond the script, rooted in real places and lived detail, in this story of solidarity under oppression."
+    },
+    {
+     "outlet": "Variety",
+     "critic": "Siddhant Adlakha",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-05-21",
+     "url": "https://variety.com/2025/film/reviews/homebound-review-1236405833/",
+     "summary": "A positive Cannes review calling it a vital, moving friendship drama and a searing indictment of modern India, lifted by naturalistic lead performances."
+    },
+    {
+     "outlet": "The Hindu",
+     "critic": "Anuj Kumar",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-09-25",
+     "url": "https://www.thehindu.com/entertainment/movies/homebound-movie-review-neeraj-ghaywan-ishaan-khatter-vishal-jethwa-janhvi-kapoor-oscars/article70092538.ece",
+     "summary": "Finds it immersive and emotionally resonant on caste, religious prejudice and the lockdown migrant crisis, with natural leads, though it sometimes plays like an explainer for global viewers."
+    }
+   ]
+  },
+  {
+   "id": "paatal-lok-season-2",
+   "title": "Paatal Lok Season 2",
+   "type": "show",
+   "language": "Hindi",
+   "languages": [
+    "Hindi"
+   ],
+   "release_date": "2025-01-17",
+   "platform": "Amazon Prime Video",
+   "director": "Avinash Arun",
+   "cast": [
+    "Jaideep Ahlawat",
+    "Ishwak Singh",
+    "Gul Panag",
+    "Tillotama Shome",
+    "Nagesh Kukunoor"
+   ],
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "synopsis": "Delhi Police inspector Hathi Ram Chaudhary is drawn into the investigation of a Naga businessman's murder during a summit in Delhi. With his former junior Imran Ansari, now his superior, he follows the trail to Nagaland, where politics, business and old conflicts collide.",
+   "source_url": "https://en.wikipedia.org/wiki/Paatal_Lok",
+   "critic_reviews": [
+    {
+     "outlet": "The Times of India",
+     "critic": "Ronak Kotecha",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-01-17",
+     "url": "https://timesofindia.indiatimes.com/web-series/reviews/hindi/paatal-lok/paatal-lok-season-2/seasonreview/117250302.cms",
+     "summary": "Says the long wait pays off with a dark, haunting and thought-provoking thriller that balances brilliance with a complex plot."
+    },
+    {
+     "outlet": "NDTV",
+     "critic": "Saibal Chatterjee",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-01-17",
+     "url": "https://www.ndtv.com/entertainment/paatal-lok-season-2-review-as-good-as-season-1-4-stars-7492584",
+     "summary": "Finds the second season as good as the first, with Jaideep Ahlawat so absorbed into his inspector that actor and character are inseparable."
+    },
+    {
+     "outlet": "The Hollywood Reporter India",
+     "critic": "Rahul Desai",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-01-17",
+     "url": "https://www.hollywoodreporterindia.com/reviews/streaming/paatal-lok-season-2-series-review-a-world-class-sequel-well-worth-the-wait",
+     "summary": "Calls it a world-class sequel worth the wait, built around a layered portrait of a stubborn, overlooked cop played superbly by Ahlawat."
+    },
+    {
+     "outlet": "The New Indian Express",
+     "critic": "Kartik Bhardwaj",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-01-18",
+     "url": "https://www.newindianexpress.com/entertainment/review/2025/Jan/18/pataal-lok-season-2-movie-review-riveting-mystery-sans-the-bite",
+     "summary": "Finds the mystery well crafted and gripping, but says the satire lacks bite, the narrative sags in places and it leans on callbacks to season one."
+    },
+    {
+     "outlet": "Scroll",
+     "critic": "Nandini Ramnath",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2025-01-17",
+     "url": "https://scroll.in/reel/1077991/paatal-lok-season-2-review-the-netherworld-has-a-new-address-but-a-familiar-roadmap",
+     "summary": "A mixed review: suspenseful and emotionally involving with fine acting, but less potent and political than season one, with writing that spells out too much."
+    },
+    {
+     "outlet": "The Quint",
+     "critic": "Pratikshya Mishra",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-01-17",
+     "url": "https://www.thequint.com/entertainment/celebrities/paatal-lok-season-2-full-show-review-prime-video-jaideep-ahlawat-2025-tillotama-shome-police-procedural",
+     "summary": "Hails the season as superb fictional storytelling with empathy and striking camerawork, noting only that a few threads are left unresolved."
+    }
+   ]
+  },
+  {
+   "id": "black-warrant",
+   "title": "Black Warrant",
+   "type": "show",
+   "language": "Hindi",
+   "languages": [
+    "Hindi"
+   ],
+   "release_date": "2025-01-10",
+   "platform": "Netflix",
+   "director": "Vikramaditya Motwane, Satyanshu Singh, Arkesh Ajay, Rohin Raveendran Nair, Ambiecka Pandit",
+   "cast": [
+    "Zahan Kapoor",
+    "Rahul Bhat",
+    "Paramvir Singh Cheema",
+    "Anurag Thakur",
+    "Sidhant Gupta"
+   ],
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "synopsis": "Set in the early 1980s, a timid rookie jailer joins Tihar Jail in Delhi and must learn to survive its gang feuds, corruption and brutal routines. Based on the memoir Black Warrant: Confessions of a Tihar Jailer, the series follows his struggle to stay honest inside the system.",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Warrant_(TV_series)",
+   "critic_reviews": [
+    {
+     "outlet": "The Indian Express",
+     "critic": "Shubhra Gupta",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-01-10",
+     "url": "https://indianexpress.com/article/entertainment/web-series/black-warrant-review-insider-account-of-tihar-jail-is-gritty-as-real-as-possible-9771268/",
+     "summary": "Finds this insider account of Tihar gritty and convincingly real, going the full distance in exposing the prison's power structure and its caste and religious hierarchies."
+    },
+    {
+     "outlet": "NDTV",
+     "critic": "Saibal Chatterjee",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-01-10",
+     "url": "https://www.ndtv.com/entertainment/black-warrant-review-firmly-focussed-series-warrants-bingeing-on-3-stars-7441918",
+     "summary": "Calls it a firmly focused, absorbing story of a young jailer's baptism by fire and an insightful snapshot of an era, worth bingeing."
+    },
+    {
+     "outlet": "Scroll",
+     "critic": "Nandini Ramnath",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2025-01-10",
+     "url": "https://scroll.in/reel/1077635/black-warrant-review-grim-show-about-tihar-prison-life-rarely-lets-up",
+     "summary": "A mixed review: praises Rahul Bhat and some gripping stretches, but finds the show covers familiar ground, loses momentum and treats its weightier themes lightly."
+    },
+    {
+     "outlet": "The Hindu",
+     "critic": "Shilajit Mitra",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-01-10",
+     "url": "https://www.thehindu.com/entertainment/movies/black-warrant-series-review-scenes-from-a-prison/article69085859.ece",
+     "summary": "A positive review of a grim, uneasy prison series that keeps viewers invested through detailed writing, with Zahan Kapoor quietly convincing in the lead."
+    },
+    {
+     "outlet": "The Quint",
+     "critic": "Pratikshya Mishra",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-01-10",
+     "url": "https://www.thequint.com/entertainment/movie-reviews/black-warrant-full-show-netflix-review-vikramaditya-motwane-zahan-kapoor-tihar-jail-inspired-by-real-stories",
+     "summary": "Calls Zahan Kapoor a revelation in a gritty, unflinching show about power inside Tihar, with Anurag Thakur and Paramvir Singh Cheema also strong."
+    },
+    {
+     "outlet": "The Hollywood Reporter India",
+     "critic": "Rahul Desai",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-01-10",
+     "url": "https://www.hollywoodreporterindia.com/reviews/streaming/black-warrant-series-review-a-smart-subversive-and-self-contained-jailhouse-drama",
+     "summary": "Calls it a smart, subversive and self-contained jailhouse drama with strong writing and acting, though its plotless, low-stakes style can be demanding."
+    }
+   ]
+  },
+  {
+   "id": "tourist-family",
+   "title": "Tourist Family",
+   "type": "movie",
+   "language": "Tamil",
+   "languages": [
+    "Tamil"
+   ],
+   "release_date": "2025-04-29",
+   "platform": null,
+   "director": "Abishan Jeevinth",
+   "cast": [
+    "M. Sasikumar",
+    "Simran",
+    "Mithun Jai Sankar",
+    "Kamalesh Jagan",
+    "Yogi Babu"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "synopsis": "Fleeing Sri Lanka's economic collapse, a Tamil family slips into India by boat and settles quietly in a Chennai neighbourhood. As they try to stay out of sight of the police, their warmth slowly wins over the people around them.",
+   "source_url": "https://en.wikipedia.org/wiki/Tourist_Family",
+   "critic_reviews": [
+    {
+     "outlet": "Pinkvilla",
+     "critic": "Goutham S",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-06-03",
+     "url": "https://www.pinkvilla.com/entertainment/south/tourist-family-review-sasikumars-comedy-drama-is-beautiful-tale-of-hope-and-love-that-feels-like-a-warm-hug-1390545",
+     "summary": "A feel-good, funny slice-of-life film about hope and kindness, carried by Sasikumar's effortless lead turn, Simran's balanced performance and standout work from the young actors."
+    },
+    {
+     "outlet": "The Indian Express",
+     "critic": "Avinash Ramachandran",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-05-01",
+     "url": "https://indianexpress.com/article/entertainment/movie-review/tourist-family-review-sasikumar-simran-headline-a-heartwarming-and-beautiful-film-9973604/",
+     "summary": "A heartwarming film about loving your neighbour, with Sasikumar and Simran leading a story that makes audiences laugh freely while also giving them plenty to think about."
+    },
+    {
+     "outlet": "Hindustan Times",
+     "critic": "Latha Srinivasan",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-05-01",
+     "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/tourist-family-movie-review-a-feel-good-entertainer-elevated-by-a-stellar-sasikumar-and-simran-101746097396944.html",
+     "summary": "A feel-good entertainer lifted by Sasikumar and Simran, who feel real as a couple. The trope is familiar, but the telling is fresh and its message of humanity lands."
+    },
+    {
+     "outlet": "Cinema Express",
+     "critic": "Jayabhuvaneshwari B",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-04-30",
+     "url": "https://www.cinemaexpress.com/tamil/review/2025/Apr/30/tourist-family-movie-review-a-soulful-tale-of-survival-and-solidarity",
+     "summary": "A soulful tale of survival and solidarity that works as a character study, balancing grief and gentle humour with ease and leaving viewers wanting to be a little kinder."
+    },
+    {
+     "outlet": "The Times of India",
+     "critic": "Abhinav Subramanian",
+     "rating": "2.5/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2025-04-29",
+     "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/tourist-family/movie-review/120738357.cms",
+     "summary": "A relevant premise about refugees starting over, but the film leans on contrived, predictable beats engineered to win sympathy, so the emotion often feels forced and the narrative formulaic."
+    },
+    {
+     "outlet": "The Hollywood Reporter India",
+     "critic": "Prathyush Parasuraman",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2025-05-01",
+     "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/tourist-family-movie-review-sasikumar-simran-carry-this-naive-but-charming-refugee-drama",
+     "summary": "The leads carry a charming drama, but the film is so committed to sweetness that it smooths over displacement and police threat, which makes it feel naive, constructed and at times tiresome."
+    }
+   ]
+  },
+  {
+   "id": "they-call-him-og",
+   "title": "They Call Him OG",
+   "type": "movie",
+   "language": "Telugu",
+   "languages": [
+    "Telugu"
+   ],
+   "release_date": "2025-09-25",
+   "platform": null,
+   "director": "Sujeeth",
+   "cast": [
+    "Pawan Kalyan",
+    "Emraan Hashmi",
+    "Prakash Raj",
+    "Priyanka Mohan",
+    "Arjun Das"
+   ],
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "synopsis": "Ojas Gambheera, a samurai-trained gangster who vanished from Bombay a decade earlier, returns in 1993 when the family of his old mentor comes under threat. His comeback sets him on a collision course with the ruthless crime lord Omi Bhau.",
+   "source_url": "https://en.wikipedia.org/wiki/They_Call_Him_OG",
+   "critic_reviews": [
+    {
+     "outlet": "The Indian Express",
+     "critic": "Swaroop Kodur",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-09-25",
+     "url": "https://indianexpress.com/article/entertainment/movie-review/they-call-him-og-movie-review-pawan-kalyan-commands-og-control-in-sujeeths-actioner-10270509/",
+     "summary": "An entertaining film made by a hardcore fan for hardcore fans. The writing plays it safe, but technical polish and Pawan Kalyan's assured, stylish presence keep it enjoyable."
+    },
+    {
+     "outlet": "Free Press Journal",
+     "critic": "Satish Sundaresan",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-09-25",
+     "url": "https://www.freepressjournal.in/entertainment/og-review-tigers-pawan-kalyan-emraan-hashmi-fight-it-out-for-lions-share-in-this-sujeeth-directed-film",
+     "summary": "An all-out action film worth watching for its striking cinematography and a standout action set piece, with Pawan Kalyan and Emraan Hashmi giving fans their money's worth."
+    },
+    {
+     "outlet": "Pinkvilla",
+     "critic": "Goutham S",
+     "rating": "2.5/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2025-09-25",
+     "url": "https://www.pinkvilla.com/entertainment/south/they-call-him-og-review-a-treat-for-pawan-kalyan-fans-that-ventures-into-predictable-territory-1397178",
+     "summary": "A fan's love letter to his idol that pleases devotees, but a predictable hero-versus-villain screenplay, weak dialogue and patchy editing leave little for general viewers despite Pawan Kalyan's charisma."
+    },
+    {
+     "outlet": "Deccan Chronicle",
+     "critic": "BVS Prakash",
+     "rating": "2.5/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2025-09-25",
+     "url": "https://www.deccanchronicle.com/entertainment/movie-review/og-review-pawan-kalyan-goes-all-guns-blazing-but-convoluted-plot-dampens-him-1906061",
+     "summary": "High-octane action cannot rescue a predictable, one-dimensional story. The director leans entirely on the star's image, so the film plays more like a tribute than a fully realised drama."
+    },
+    {
+     "outlet": "The News Minute",
+     "critic": "Jahnavi",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2025-09-25",
+     "url": "https://www.thenewsminute.com/telangana/pawan-kalyans-og-review-even-the-style-isnt-substantial-enough-in-this-gangster-drama",
+     "summary": "The film badly wants to be spectacular, and a few moments may thrill fans, but its swagger cannot redeem it; for an ordinary viewer it feels like a string of fan edits."
+    },
+    {
+     "outlet": "The Hollywood Reporter India",
+     "critic": "Sruthi Ganapathy Raman",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2025-09-25",
+     "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/og-movie-review-pawan-kalyan-film-is-stylish-in-form-dated-in-drama",
+     "summary": "Inventive stunts and sleek camerawork package familiar gangster templates into a nifty ride, but flat writing, underused characters and a forgettable villain leave the drama feeling dull and dated."
+    }
+   ]
+  },
+  {
+   "id": "lokah-chapter-1-chandra",
+   "title": "Lokah Chapter 1: Chandra",
+   "type": "movie",
+   "language": "Malayalam",
+   "languages": [
+    "Malayalam"
+   ],
+   "release_date": "2025-08-28",
+   "platform": null,
+   "director": "Dominic Arun",
+   "cast": [
+    "Kalyani Priyadarshan",
+    "Naslen",
+    "Sandy",
+    "Chandu Salim Kumar",
+    "Arun Kurian"
+   ],
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Thriller"
+   ],
+   "synopsis": "Chandra, a mysterious young woman with extraordinary powers, moves into a Bengaluru apartment and catches the eye of her curious neighbour Sunny. Her secret life soon pulls them into a clash with a corrupt police officer and a dangerous criminal ring.",
+   "source_url": "https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra",
+   "critic_reviews": [
+    {
+     "outlet": "The Indian Express",
+     "critic": "Anandu Suresh",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-08-29",
+     "url": "https://indianexpress.com/article/entertainment/movie-review/lokah-chapter-1-review-kalyani-priyadarshan-naslen-deliver-one-of-indian-cinemas-finest-superhero-films-10215021/",
+     "summary": "One of Indian cinema's finest superhero films, because its grandeur goes beyond visuals to tight writing. Kalyani is charming in the lead and Naslen handles comedy and emotion splendidly."
+    },
+    {
+     "outlet": "Gulf News",
+     "critic": "Manjusha Radhakrishnan",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-09-01",
+     "url": "https://gulfnews.com/entertainment/lokah-chapter-1-chandra-movie-review-superhero-saga-done-right-blending-indian-folklore-with-hollywood-swagger-1.500252238",
+     "summary": "A smart, stylish superhero saga that blends Indian folklore with Hollywood swagger. Kalyani owns every frame and Naslen is pitch-perfect, though the second half meanders a little."
+    },
+    {
+     "outlet": "The New Indian Express",
+     "critic": "Vivek Santhosh",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-08-29",
+     "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2025/Aug/29/malayalamreview2025aug28lokah-chapter-1-chandra-movie-review-a-blazing-reimagination-of-a-home-grown-world-of-myth",
+     "summary": "A bold reimagining of home-grown myth that feels genuinely new for Malayalam cinema. The second half has flaws, but the experience is unforgettable and could seed a homegrown cinematic universe."
+    },
+    {
+     "outlet": "Onmanorama",
+     "critic": "Swathi P Ajith",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-08-28",
+     "url": "https://www.onmanorama.com/entertainment/movie-reviews/2025/08/28/lokah-part-one-chandra-movie-review-dominic-arun-kalyani-priyadarshan-naslen.html",
+     "summary": "A bold visual treat that lives up to the hype, building a believable world and an intriguing heroine. It does not rewrite the genre and pacing sags, but it deserves a big-screen watch."
+    },
+    {
+     "outlet": "The Hindu",
+     "critic": "Athira M",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-08-29",
+     "url": "https://www.thehindu.com/entertainment/movies/lokah-chapter-1-chandra-movie-review-kalyani-priyadarshan-naslen-malayalam-movie-arun-dominic-fantasy-thriller/article69988671.ece",
+     "summary": "A cinematic treat that could teach others how to do superheroes. Dominic Arun's writing reveals Chandra's mystery with finesse, reimagines a folklore figure with conviction, and Kalyani steals the show."
+    },
+    {
+     "outlet": "Outlook",
+     "critic": "Sakshi Salil Chavan",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-09-02",
+     "url": "https://www.outlookindia.com/art-entertainment/movie-review/lokah-chapter-1-chandra-review-a-masterclass-in-worldbuilding-franchise-debuts",
+     "summary": "A brilliant fantasy fable that fuses myth with the modern world, and a masterclass in world-building for a franchise debut, set apart by its character-driven execution."
+    }
+   ]
+  },
+  {
+   "id": "kantara-chapter-1",
+   "title": "Kantara: Chapter 1",
+   "type": "movie",
+   "language": "Kannada",
+   "languages": [
+    "Kannada",
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Malayalam"
+   ],
+   "release_date": "2025-10-02",
+   "platform": null,
+   "director": "Rishab Shetty",
+   "cast": [
+    "Rishab Shetty",
+    "Rukmini Vasanth",
+    "Jayaram",
+    "Gulshan Devaiah"
+   ],
+   "genres": [
+    "Action",
+    "Mythology",
+    "Period"
+   ],
+   "synopsis": "A prequel to Kantara set in coastal Karnataka during the Kadamba era, it traces the origins of the forest's guardian spirits. Berme, a warrior of the Kantara tribe, stands against an ambitious prince who wants to seize the sacred forest and its riches.",
+   "source_url": "https://en.wikipedia.org/wiki/Kantara:_Chapter_1",
+   "critic_reviews": [
+    {
+     "outlet": "Scroll",
+     "critic": "Nandini Ramnath",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-10-02",
+     "url": "https://scroll.in/reel/1087048/kantara-chapter-1-review-a-wooooooaaaav-worthy-tale-of-enchantment",
+     "summary": "An enchanting tale that, though unwieldy and crowded at nearly three hours, sustains its spell through superb world-building and a balance of spectacle and ideas, with Shetty in roaring form."
+    },
+    {
+     "outlet": "Rediff",
+     "critic": "Arjun Menon",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-10-02",
+     "url": "https://www.rediff.com/movies/review/kantara-a-legend-chapter-1-review/20251002.htm",
+     "summary": "A sight worth seeing on the biggest screen, opening a new portal of myths and histories and stirring genuine awe, though its outlandish ideas may not match every viewer's expectations."
+    },
+    {
+     "outlet": "Hindustan Times",
+     "critic": "Abhimanyu Mathur",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-10-02",
+     "url": "https://www.hindustantimes.com/entertainment/others/kantara-chapter-1-review-folk-goes-mass-as-rishab-shetty-rukmini-vasanth-excel-in-uneven-but-visually-splendid-prequel-101759390665616.html",
+     "summary": "An uneven prequel that tests patience before paying off with one of the most visually stunning climaxes in recent memory. More mass than folk, but still very watchable."
+    },
+    {
+     "outlet": "Outlook",
+     "critic": "Sakshi Salil Chavan",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-10-02",
+     "url": "https://www.outlookindia.com/art-entertainment/movie-review/kantara-the-legend-chapter-1-review-a-feast-for-the-eyes-yet-emotionally-elusive-2",
+     "summary": "A feast for the eyes with ambitious scope and world-building, but it leans on spectacle over depth, and the writing stays lukewarm and emotionally distant compared with the original."
+    },
+    {
+     "outlet": "Deccan Chronicle",
+     "critic": "BVS Prakash",
+     "rating": "2/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2025-10-03",
+     "url": "https://www.deccanchronicle.com/entertainment/kantara-chapter-1-review-rishab-shetty-leans-on-mystical-magic-irrational-beliefs-over-logic-1907705",
+     "summary": "An over-ambitious prequel that piles on mystical elements at the cost of logic. It repeats the first film's big moments without their thrill, despite solid acting from the leads."
+    },
+    {
+     "outlet": "Deccan Herald",
+     "critic": "Pranati A S",
+     "rating": "2/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2025-10-02",
+     "url": "https://www.deccanherald.com/entertainment/kantara-chapter-1-review-contentious-mythmaking-in-a-grand-spectacle-3750263",
+     "summary": "Feels like the first film with a bigger budget and a new timeline. The review also questions how its mythmaking reframes local folk beliefs and again relies on divine intervention."
+    }
+   ]
+  },
+  {
+   "id": "court-2014",
+   "title": "Court",
+   "type": "movie",
+   "language": "Marathi",
+   "languages": [
+    "Marathi",
+    "Hindi",
+    "Gujarati",
+    "English"
+   ],
+   "release_date": "2015-04-17",
+   "premiere": {
+    "date": "2014-09-04",
+    "event": "Venice International Film Festival"
+   },
+   "platform": null,
+   "director": "Chaitanya Tamhane",
+   "cast": [
+    "Vira Sathidar",
+    "Vivek Gomber",
+    "Geetanjali Kulkarni",
+    "Pradeep Joshi",
+    "Usha Bane"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "synopsis": "An ageing Dalit activist and street performer in Mumbai is arrested and accused of abetting the death of a sewer worker. The film follows his slow trial through the lower courts and the ordinary lives of the defence lawyer, the prosecutor and the judge outside the courtroom.",
+   "source_url": "https://en.wikipedia.org/wiki/Court_(2014_film)",
+   "critic_reviews": [
+    {
+     "outlet": "Film Companion",
+     "critic": "Anupama Chopra",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2015-04-16",
+     "url": "https://www.filmcompanion.in/reviews/court-bollywood-movie-review-anupama-chopra",
+     "summary": "Calls it a remarkably assured debut and a quietly sharp indictment of the judicial system that also exposes divides of class and caste; strongly recommends seeing it."
+    },
+    {
+     "outlet": "The Indian Express",
+     "critic": "Shubhra Gupta",
+     "rating": "4/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2015-04-17",
+     "url": "https://indianexpress.com/article/entertainment/movie-review/court-film-review-it-is-a-searing-unmissable-film%e2%80%8b-the-best-you-will-see-this-year/",
+     "summary": "Hails a searing, urgent film told in a near-documentary style, with naturalistic acting; only small complaint is that it sometimes opens too many fronts at once."
+    },
+    {
+     "outlet": "Rediff",
+     "critic": "Raja Sen",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2015-04-17",
+     "url": "https://www.rediff.com/movies/review/review-court-works-far-better-in-parts-than-as-a-whole/20150417.htm",
+     "summary": "Admires the striking frames and lead performances of a strong debut, but finds the points repetitive and the long takes distracting, so it bites less than sharper legal satire."
+    },
+    {
+     "outlet": "Variety",
+     "critic": "Jay Weissberg",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2014-09-06",
+     "url": "https://variety.com/2014/film/festivals/venice-film-review-court-1201299771/",
+     "summary": "Venice review praising an impressive debut whose intelligent, understated script and naturalism expose a dysfunctional justice system while commenting on class, education and access to power."
+    },
+    {
+     "outlet": "The Hollywood Reporter",
+     "critic": "Neil Young",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2014-10-24",
+     "url": "https://www.hollywoodreporter.com/news/general-news/court-antalya-review-743278/",
+     "summary": "Sees a quietly steely legal procedural that marks Tamhane as a major young talent; notes occasional signs of inexperience but calls the whole a work of striking confidence."
+    },
+    {
+     "outlet": "The Quint",
+     "critic": "Mihir Fadnavis",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2015-04-16",
+     "url": "https://www.thequint.com/entertainment/film-review-court-is-both-intelligent-and-challenging",
+     "summary": "Finds it sobering, superbly acted and among the best films of the year, though shots linger too long and the ending may divide mainstream viewers."
+    }
+   ]
+  },
+  {
+   "id": "sthal-2025",
+   "title": "Sthal",
+   "type": "movie",
+   "language": "Marathi",
+   "languages": [
+    "Marathi"
+   ],
+   "release_date": "2025-03-07",
+   "premiere": {
+    "date": "2023-09",
+    "event": "Toronto International Film Festival"
+   },
+   "platform": null,
+   "director": "Jayant Digambar Somalkar",
+   "cast": [
+    "Nandini Chikte",
+    "Taranath Khiratkar",
+    "Sangita Sonekar",
+    "Suyog Dhawas",
+    "Sandip Somalkar"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "synopsis": "In a village in Maharashtra, college student Savita wants to finish her studies and build a career, but her father, a struggling cotton farmer, is set on finding her a groom. She is paraded before one prospective family after another and judged on her looks, height and caste.",
+   "source_url": "https://en.wikipedia.org/wiki/Sthal",
+   "critic_reviews": [
+    {
+     "outlet": "The Times of India",
+     "critic": "Mihir Bhanage",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-03-07",
+     "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/sthal/movie-review/118780433.cms",
+     "summary": "Calls it a simple but striking takedown of bride selection that avoids preaching; notes stretched scenes and an uncertain climax but urges viewers to see it in cinemas."
+    },
+    {
+     "outlet": "Outlook",
+     "critic": "Debanjan Dhar",
+     "rating": "3.5/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2025-03-06",
+     "url": "https://www.outlookindia.com/art-entertainment/sthal-review-an-acutely-observed-takedown-of-indian-match-making",
+     "summary": "Praises an unsettling debut about the dehumanising ritual of arranged-marriage meetings, anchored by Nandini Chikte, though side plots slow the pace and dilute the tension."
+    },
+    {
+     "outlet": "Hindustan Times",
+     "critic": "Santanu Das",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2023-11-14",
+     "url": "https://www.hindustantimes.com/entertainment/others/sthal-review-a-confident-unsparing-look-at-the-reality-of-indian-matchmaking-101699951576525.html",
+     "summary": "Describes a confident, nuanced debut that unsparingly shows a young woman objectified by matchmaking, with fine turns from Chikte and the actor playing her father."
+    },
+    {
+     "outlet": "The Hindu",
+     "critic": "Anuj Kumar",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-03-08",
+     "url": "https://www.thehindu.com/entertainment/movies/sthal-movie-review-a-sharp-critique-of-traditional-matchmaking-practice/article69306148.ece",
+     "summary": "Sees a deceptively simple coming-of-age story that sharply critiques patriarchal matchmaking, with the heroine's quiet resolve leaving the viewer both disturbed and hopeful."
+    },
+    {
+     "outlet": "Scroll",
+     "critic": "Nandini Ramnath",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2025-03-07",
+     "url": "https://scroll.in/reel/1079906/sthal-review-a-memorable-exploration-of-a-womans-real-place-in-society",
+     "summary": "Finds an observational, honest and compassionate drama that is neither preachy nor heavy; a few first-time hiccups do not weaken its clear view of the heroine's situation."
+    },
+    {
+     "outlet": "The Quint",
+     "critic": "Garima Sadhwani",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2023-09-10",
+     "url": "https://www.thequint.com/entertainment/movie-reviews/sthal-a-match-review-marathi-film-tiff",
+     "summary": "Festival review praising a near-documentary look at patriarchy that avoids sermonising; even when the plot seems predictable, the sudden ending lands with real force."
+    }
+   ]
+  },
+  {
+   "id": "dostojee-2022",
+   "title": "Dostojee",
+   "type": "movie",
+   "language": "Bengali",
+   "languages": [
+    "Bengali"
+   ],
+   "release_date": "2022-11-11",
+   "premiere": {
+    "date": "2021-10-12",
+    "event": "BFI London Film Festival"
+   },
+   "platform": null,
+   "director": "Prasun Chatterjee",
+   "cast": [
+    "Arif Shaikh",
+    "Asik Shaikh",
+    "Jayati Chakraborty",
+    "Anujoy Chattopadhyay",
+    "Swatilekha Kundu"
+   ],
+   "genres": [
+    "Drama",
+    "Period"
+   ],
+   "synopsis": "In a border village in Murshidabad in the early 1990s, two eight-year-old neighbours, one Hindu and one Muslim, are inseparable friends. As religious tension spreads through the village after the Babri Masjid demolition, the adults around them draw apart and the boys' bond is put to the test.",
+   "source_url": "https://en.wikipedia.org/wiki/Dostojee",
+   "critic_reviews": [
+    {
+     "outlet": "Scroll",
+     "critic": "Nandini Ramnath",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2021-10-25",
+     "url": "https://scroll.in/reel/1008496/bengali-film-dostojee-is-a-moving-portrait-of-boyhood-and-a-friendship-beyond-boundaries",
+     "summary": "Festival review calling it a moving portrait of boyhood in which a friendship survives communal strain, quietly reflecting what many Indians have lost to religious bigotry."
+    },
+    {
+     "outlet": "Outlook",
+     "critic": "Bhaswati Ghosh",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2022-09-15",
+     "url": "https://www.outlookindia.com/art-entertainment/film-review-of-dostojee-2021-friendship-in-the-time-of-mistrust-magazine-223507",
+     "summary": "Praises a compelling yet poetic film about a cross-faith childhood friendship, admiring its symbolic storytelling, rural Bengal imagery and an open-ended final scene."
+    },
+    {
+     "outlet": "Film Companion",
+     "critic": "Deepanjana Pal",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2022-11-10",
+     "url": "https://www.filmcompanion.in/reviews/bengali-review/dostojee-review-a-lyrical-moving-tale-of-friendship",
+     "summary": "Hails a lyrical first half and a promising new voice, but finds the second half uneven, with a contrived turn, laboured silences and a slide into sentimentality."
+    },
+    {
+     "outlet": "Asian Movie Pulse",
+     "critic": "Joanna Kończak",
+     "rating": null,
+     "verdict": "sahi",
+     "basis": "tone",
+     "date": "2021-11-05",
+     "url": "https://asianmoviepulse.com/2021/11/film-review-dostojee-2021-by-prasun-chatterjee/",
+     "summary": "Admires a poetic film where the boys' broken friendship mirrors a torn social fabric, finding its symbolism resonant and its themes painfully relevant to India today."
+    },
+    {
+     "outlet": "High On Films",
+     "critic": "Suman Saha",
+     "rating": null,
+     "verdict": "nahi",
+     "basis": "tone",
+     "date": "2022-11-13",
+     "url": "https://www.highonfilms.com/dostojee-2021-review/",
+     "summary": "Enjoys the natural rhythm of the opening, but feels the narrative loses its way after the interval; still calls it an honest film worth seeing."
+    }
+   ]
+  },
+  {
+   "id": "ajogyo-2024",
+   "title": "Ajogyo",
+   "type": "movie",
+   "language": "Bengali",
+   "languages": [
+    "Bengali"
+   ],
+   "release_date": "2024-06-07",
+   "platform": null,
+   "director": "Kaushik Ganguly",
+   "cast": [
+    "Prosenjit Chatterjee",
+    "Rituparna Sengupta",
+    "Silajit Majumder",
+    "Lily Chakravarty"
+   ],
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "synopsis": "After Raktim loses his bank job, his wife Parna returns to work while he struggles at home. A charming stranger, Prosen, befriends Raktim and offers to help the family, but he shares a hidden past with Parna.",
+   "source_url": "https://en.wikipedia.org/wiki/Ajogyo",
+   "critic_reviews": [
+    {
+     "outlet": "The Times of India",
+     "critic": "Poorna Banerjee",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2024-06-08",
+     "url": "https://timesofindia.indiatimes.com/entertainment/bengali/movie-reviews/ajogyo/movie-review/110823872.cms",
+     "summary": "Likes the slow-building intrigue and Silajit's natural turn, but the second half drags, side characters are thin and the lead pair lacks chemistry."
+    },
+    {
+     "outlet": "OTTplay",
+     "critic": "Shamayita Chakraborty",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2024-06-08",
+     "url": "https://www.ottplay.com/review/ajogyo-review-silajit-majumder-shines-while-prosenjit-chatterjee-and-rituparna-senguptas-chemistry-sparkles-in-this-mundane-drama/0973eb9429126",
+     "summary": "A one-time watch: Silajit Majumder gives one of his best performances and the leads have spark, but a thin story and stray subplots make it drawn out."
+    },
+    {
+     "outlet": "Millennium Post",
+     "critic": "Anindita Acharya",
+     "rating": "3/5",
+     "verdict": "sahi",
+     "basis": "rating",
+     "date": "2024-06-13",
+     "url": "https://www.millenniumpost.in/entertainment/ajogyo-review-compelling-chemistry-between-prosenjit-and-rituparna-pulls-you-into-the-film-567814",
+     "summary": "Finds the understated chemistry between Prosenjit and Rituparna compelling, and reads the film as a poignant study of unfulfilled love that stays with the viewer."
+    },
+    {
+     "outlet": "Cine Kolkata",
+     "critic": "Souvik Saha",
+     "rating": "2.5/5",
+     "verdict": "nahi",
+     "basis": "rating",
+     "date": "2024-06-08",
+     "url": "https://cinekolkata.com/review/ajogyo-review-kaushik-gangulys-weakest-film-despite-stellar-performances/",
+     "summary": "Calls it the director's weakest work despite strong performances and dialogue, with a slow second half; advises watching with low expectations."
     }
    ]
   }

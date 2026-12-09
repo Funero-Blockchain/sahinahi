@@ -4,10 +4,17 @@
 
 - **Live site:** https://funero-blockchain.github.io/sahinahi/
 - **Source:** https://github.com/Funero-Blockchain/sahinahi
+- **Try it in one click:** open any title and press **Try it as guest** (username `guest`, password `sahinahi-guest`), or create your own account.
+
+| Home (desktop) | Title page after rating | Phone |
+|---|---|---|
+| ![Home page with Trending and New releases](docs/screenshots/home-desktop.png) | ![Homebound: critic and audience Sahi%, Certified Sahi, rating form](docs/screenshots/rated-desktop.png) | ![Amaran on a phone: 75% but Not Certified, only 4 reviews](docs/screenshots/title-phone.png) |
+
+More screenshots: [title page](docs/screenshots/title-desktop.png), [filters](docs/screenshots/browse-filters-desktop.png), [home on a phone](docs/screenshots/home-phone.png).
 
 ## Features
 
-- **Home page** with rows for Trending, New releases, Certified Sahi and OTT shows, plus a search box and language chips.
+- **Home page** with rows for Trending, New releases, Certified Sahi and OTT shows, plus a search box, language chips with title counts, and a live count of titles, critic reviews, outlets and Certified Sahi titles.
 - **Title pages** show an original poster card, the title, its language(s) and release date (with the platform for OTT shows), genres, director, cast and a synopsis. Each also shows:
   - the **critic Sahi%** and the **audience Sahi%**;
   - the Certified Sahi status, with the reason it applies or not;
@@ -17,6 +24,7 @@
   - Each user has one rating per title and can change or remove it.
   - The audience Sahi% and the review list update immediately.
   - A "My ratings" page lists everything you rated.
+  - A one-click **guest account** lets a reviewer try rating without typing anything.
 - **Certified Sahi badge**, only on titles that meet the rule below.
 - **Responsive design** for phones (checked at 390 px) and desktop (checked at 1280 px). Pages are keyboard accessible and announce score changes with aria-live.
 - **About page** explaining the scoring, the badge rule, the data sources and the demo limits.
@@ -31,20 +39,32 @@
 | **Certified Sahi** | **Critic Sahi% ≥ 75 from at least 5 verified critic reviews.** A title with fewer reviews never gets the badge, however positive they are. Example: Amaran is at 75% but has only 4 verified reviews, so it is not certified. |
 | Trending | Titles released in the 24 months before the newest title, ranked by review activity (critic reviews plus audience ratings) |
 
-The rule lives in one place, `site/js/core.js` (`CERTIFIED_MIN_PCT`, `CERTIFIED_MIN_REVIEWS`). Tests check the edge cases. With the current data, 8 of the 20 titles qualify.
+The rule lives in one place, `site/js/core.js` (`CERTIFIED_MIN_PCT`, `CERTIFIED_MIN_REVIEWS`). Tests check the edge cases. With the current data, 14 of the 32 titles qualify.
 
-## Seed data: 20 real titles and 106 real critic reviews
+## Seed data: 32 real titles and 175 real critic reviews
 
-`site/data/titles.json` holds 20 real titles: 17 films (Hindi, Tamil, Telugu, Malayalam, Kannada, Bengali and Marathi) plus 3 Hindi OTT series. They are 12th Fail, Laapataa Ladies, Stree 2, Jawan, Animal, Adipurush, Jailer, Maharaja, Amaran, RRR, Kalki 2898 AD, Manjummel Boys, Aavesham, Bramayugam, Kantara, Aparajito (Bengali), Sairat (Marathi), Panchayat Season 3 (Prime Video), Scam 1992 (SonyLIV) and Heeramandi (Netflix).
+`site/data/titles.json` holds 32 real titles (the brief asks for about 20): 27 films in all seven languages plus 5 OTT series, from 2015 to October 2025.
+
+| Language | Titles |
+|---|---|
+| Hindi | 12th Fail, Laapataa Ladies, Stree 2, Jawan, Animal, Adipurush, Chhaava, Homebound |
+| Hindi OTT series | Panchayat Season 3 and Paatal Lok Season 2 (Prime Video), Scam 1992 (SonyLIV), Heeramandi and Black Warrant (Netflix) |
+| Tamil | Jailer, Maharaja, Amaran, Tourist Family |
+| Telugu | RRR, Kalki 2898 AD, They Call Him OG |
+| Malayalam | Manjummel Boys, Aavesham, Bramayugam, Lokah Chapter 1: Chandra |
+| Kannada | Kantara, Kantara: Chapter 1 |
+| Bengali | Aparajito, Dostojee, Ajogyo |
+| Marathi | Sairat, Court, Sthal |
 
 - **Facts.** Language, release date, director, cast and genres were checked against each title's Wikipedia page. The page is stored as `source_url` and linked on the title page.
-- **Critic reviews.** All 106 are real published reviews, opened and checked on 2026-12-08. Sources include Scroll, Film Companion, The Quint, Rediff, Outlook, The Week, The News Minute, Onmanorama, Gulf News, Khaleej Times, Deccan Chronicle, Pinkvilla, The Wire and Screen International.
+- **Critic reviews.** All 175 are real published reviews from 43 outlets, opened and checked on 2026-12-08 (first 20 titles) and 2026-12-09 (12 titles added in v2). Sources include Scroll, Film Companion, The Quint, The Indian Express, The Hindu, The Times of India, Hindustan Times, NDTV, Rediff, Outlook, The Week, The News Minute, Onmanorama, Cinema Express, The Hollywood Reporter India, Variety, Gulf News, Deccan Chronicle, Pinkvilla and The Wire.
   - Each review stores the outlet, the critic's byline, the rating if one is shown, the verdict and its basis (`rating` or `tone`), the date shown on the page, and the URL.
   - The one-sentence summary is our own paraphrase; there are no long quotes. Read the full review at the link.
   - A review was left out if its page could not be opened, or if it had no named critic or no date.
-  - Negative and mixed reviews were kept, so the scores reflect the real reception. Adipurush has 0%, Heeramandi 40% and Animal 50%.
+  - Negative and mixed reviews were kept, so the scores reflect the real reception. Adipurush has 0%, They Call Him OG 33%, Heeramandi 40%, and Animal and Chhaava 50%.
+  - Four films premiered at festivals before their Indian release (Court at Venice, Sthal at Toronto, Dostojee at London, Homebound at Cannes). Their optional `premiere` field records the festival and date, is shown on the title page, and lets festival reviews count.
 - **Posters.** These are original SVG cards drawn by `site/js/poster.js`: title, year, language and a colour gradient. No official artwork is copied or hotlinked.
-- **Demo audience ratings.** `site/data/demo-audience.json` holds 3 ratings per title from users named `demo_viewer_*`. They are clearly labelled as demo ratings and contain no real opinions; they exist only so the audience score is not empty on a first visit. Untick "Include demo ratings" on any title page or on the About page to exclude them.
+- **Demo audience ratings.** `site/data/demo-audience.json` holds 3 ratings per title (the number of Sahi ones out of 3 follows the critic score) from users named `demo_viewer_*`. They are clearly labelled as demo ratings and contain no real opinions; they exist only so the audience score is not empty on a first visit. Untick "Include demo ratings" on any title page or on the About page to exclude them.
 
 `node tools/validate-data.mjs` checks the data and fails on any problem. It checks the required fields, that languages and genres come from the allowed lists, and that URLs use https. It also checks that each verdict matches its rating under the 3/5 rule, that rated and unrated reviews carry the right basis, and that no review URL appears twice.
 
@@ -89,17 +109,20 @@ site/                 static site deployed to GitHub Pages
   js/store.js         browser-local accounts and ratings (swap for a backend)
   js/poster.js        original SVG poster cards
   js/app.js           hash router and views
-  data/titles.json    20 titles with sources and verified critic reviews
+  data/titles.json    32 titles with sources and verified critic reviews
   data/demo-audience.json   labelled demo ratings
 tools/validate-data.mjs     data checks
 tests/                unit and data tests; tests/e2e/acceptance.mjs browser check
+docs/screenshots/     screenshots used in this README
 .github/workflows/pages.yml test, then deploy to GitHub Pages
 ```
 
 ## Known limits
 
 - Accounts and audience ratings are per browser (see above).
-- Some outlets, including The Hindu, Indian Express, NDTV, Times of India and Hindustan Times, could not be opened by our checker. We used no review from them rather than unverified ones. Several titles therefore have 4 to 6 reviews, not dozens.
+- Every title has 4 to 6 verified reviews, not dozens. For the first 20 titles our checker could not open The Hindu, Indian Express, NDTV, Times of India or Hindustan Times, so those titles use other outlets. The 12 titles added later do include them. The two NDTV reviews block automated fetches; their byline, date and rating were checked on the Wayback Machine copies that Wikipedia cites.
+- Posters are original cards, not official artwork.
+- The newest title is from October 2025.
 - Some outlets show only an "updated" date. That is the date we store.
 
 ## License

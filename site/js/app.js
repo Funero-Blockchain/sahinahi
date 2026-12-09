@@ -14,6 +14,11 @@ const byId = new Map();
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+// One-click guest account for reviewers and judges: a normal browser-local account with a published password.
+const GUEST_USER = 'guest';
+const GUEST_PASS = 'sahinahi-guest';
+const guestButton = (next) => `<button type="button" class="btn-ghost" data-action="guest" data-next="${esc(next)}" data-testid="guest-login">Try it as guest (one click)</button>`;
+
 function showDemo() {
   return localStorage.getItem(KEY_SHOW_DEMO) !== 'off';
 }
@@ -79,6 +84,8 @@ function homePage() {
   setTitle('');
   const certified = filterTitles(TITLES, { certified: true, sort: 'critic' });
   const shows = filterTitles(TITLES, { type: 'show', sort: 'newest' });
+  const reviewCount = TITLES.reduce((n, t) => n + t.critic_reviews.length, 0);
+  const outletCount = new Set(TITLES.flatMap((t) => t.critic_reviews.map((r) => r.outlet))).size;
   app.innerHTML = `
     <section class="hero">
       <h1>Is it <span class="sahi-text">Sahi</span> or <span class="nahi-text">Nahi</span>?</h1>
@@ -88,7 +95,8 @@ function homePage() {
         <input id="home-q" name="q" type="search" placeholder="Search titles, cast, director..." autocomplete="off">
         <button type="submit">Search</button>
       </form>
-      <nav class="lang-chips" aria-label="Browse by language">${LANGUAGES.map((l) => `<a class="chip" href="#/browse?lang=${l}">${l}</a>`).join('')}</nav>
+      <nav class="lang-chips" aria-label="Browse by language">${LANGUAGES.map((l) => `<a class="chip" href="#/browse?lang=${l}">${l} <small>${TITLES.filter((t) => (t.languages || [t.language]).includes(l)).length}</small></a>`).join('')}</nav>
+      <p class="stats" data-testid="stats"><b>${TITLES.length}</b> titles · <b>${reviewCount}</b> real critic reviews from <b>${outletCount}</b> outlets · <b>${TITLES.filter(isCertified).length}</b> Certified Sahi</p>
     </section>
     ${row('Trending on SahiNahi', trending(TITLES, audienceOf), '#/browse?sort=critic')}
     ${row('New releases', newReleases(TITLES), '#/browse?sort=newest')}
@@ -152,7 +160,8 @@ function scoreBlock(t) {
 function rateForm(t) {
   const me = store.currentUser();
   if (!me) {
-    return `<div class="rate-box"><p><a class="btn" href="#/login?next=${encodeURIComponent('/title/' + t.id)}">Sign in</a> or <a href="#/signup?next=${encodeURIComponent('/title/' + t.id)}">create an account</a> to rate this title Sahi or Nahi.</p></div>`;
+    return `<div class="rate-box"><p><a class="btn" href="#/login?next=${encodeURIComponent('/title/' + t.id)}">Sign in</a> or <a href="#/signup?next=${encodeURIComponent('/title/' + t.id)}">create an account</a> to rate this title Sahi or Nahi.</p>
+      <p class="guest-line">${guestButton('/title/' + t.id)} <span class="hint">Username <code>${GUEST_USER}</code>, password <code>${GUEST_PASS}</code>.</span></p><p class="form-error" role="alert"></p></div>`;
   }
   const mine = store.myRating(t.id);
   const v = mine?.verdict || '';
@@ -187,6 +196,7 @@ function titlePage(id) {
           <dl class="facts">
             <dt>Language</dt><dd data-testid="language">${langs.map(esc).join(', ')}</dd>
             <dt>${t.type === 'show' ? 'Premiered' : 'Released'}</dt><dd data-testid="release-date">${formatDate(t.release_date)}${t.platform ? ` on ${esc(t.platform)}` : ''}</dd>
+            ${t.premiere ? `<dt>World premiere</dt><dd>${formatDate(t.premiere.date)}, ${esc(t.premiere.event)}</dd>` : ''}
             <dt>Genre</dt><dd>${t.genres.map((g) => `<a href="#/browse?genre=${encodeURIComponent(g)}">${esc(g)}</a>`).join(', ')}</dd>
             <dt>${t.type === 'show' ? 'Created / directed by' : 'Director'}</dt><dd>${esc(t.director)}</dd>
             <dt>Cast</dt><dd data-testid="cast">${t.cast.map(esc).join(', ')}</dd>
@@ -223,7 +233,8 @@ function authPage(mode, params) {
       <label for="a-pass">Password</label><input id="a-pass" name="password" type="password" autocomplete="${mode === 'login' ? 'current-password' : 'new-password'}" required minlength="8">
       <p class="form-error" role="alert"></p>
       <button type="submit">${mode === 'login' ? 'Sign in' : 'Create account'}</button>
-    </form><p>${other}</p></section>`;
+    </form><p>${other}</p>
+    <p class="guest-line">${guestButton(next)} <span class="hint">or sign in with username <code>${GUEST_USER}</code> and password <code>${GUEST_PASS}</code> after the first click.</span></p></section>`;
 }
 
 function accountPage() {
@@ -347,6 +358,15 @@ document.addEventListener('click', (e) => {
   if (action === 'logout') { store.logOut(); navigate('#/'); }
   else if (action === 'delete-account') {
     if (confirm('Delete your account and all your ratings from this browser?')) { store.deleteAccount(); navigate('#/'); }
+  } else if (action === 'guest') {
+    const next = el.dataset.next || '/';
+    store.logIn(GUEST_USER, GUEST_PASS)
+      .catch(() => store.signUp(GUEST_USER, GUEST_PASS))
+      .then(() => navigate('#' + next))
+      .catch((ex) => {
+        const err = el.closest('section, .rate-box')?.querySelector('.form-error');
+        if (err) err.textContent = ex.message; else alert(ex.message);
+      });
   } else if (action === 'unrate') {
     store.removeRating(el.closest('form').dataset.id); render();
   }

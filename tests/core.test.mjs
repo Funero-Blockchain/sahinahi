@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  CERTIFIED_MIN_PCT, CERTIFIED_MIN_REVIEWS, audienceScore, certification, criticScore, filterTitles, isCertified,
+  CERTIFIED_MIN_PCT, CERTIFIED_MIN_REVIEWS, audienceScore, certification, criticScore, filterTitles, formatDate, isCertified,
   matchesQuery, newReleases, ratingFraction, sahiPercent, trending, validatePassword, validateReview,
   validateUsername, verdictFromRating,
 } from '../site/js/core.js';
@@ -111,4 +111,9 @@ test('poster cards are original SVG with escaped text', () => {
   assert.match(svg, /not the official poster/);
   assert.ok(!/<image|href=/.test(svg), 'no external images');
   assert.deepEqual(wrapTitle('Scam 1992: The Harshad Mehta Story', 11).length <= 4, true);
+});
+
+test('dates format with or without a day', () => {
+  assert.equal(formatDate('2024-10-31'), '31 Oct 2024');
+  assert.equal(formatDate('2023-09'), 'Sep 2023');
 });
